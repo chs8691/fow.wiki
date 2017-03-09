@@ -11,9 +11,9 @@ Fow is written in Python 3.5 on Ubuntu, so it can be executed on any platform. B
 Fow is structured in a single folder system, placed every where you want. There can be multiple fows on your system. Fow supports a workflow based processing by having a command for those workflow steps, no better tools exists. Fow is stateless, and doesn't store any step status. There is no undo mechanism, but every modifying command has a 'test' option.
 A fow directory structure will look like this:
 * myFowDir
-** 00_Inbox
-** 01_Import
-** 02_Progress
+    * 00_Inbox
+    * 01_Import
+    * 02_Progress
 
 ## Workflow
 A good way to understand fow is to understand the workflow process. The fow workflow consist of the following steps.

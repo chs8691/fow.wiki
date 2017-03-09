@@ -8,13 +8,40 @@ Fow is written in Python 3.5 on Ubuntu, so it can be executed on any platform. B
 * exiftool
 
 ## What fow is - and what it's not 
+
 Fow is structured in a single folder system, placed every where you want. There can be multiple fows on your system. Fow supports a workflow based processing by having a command for those workflow steps, no better tools exists. Fow is stateless, and doesn't store any step status. There is no undo mechanism, but every modifying command has a 'test' option.
-A fow directory structure will look like this:
+A blank new fow directory structure will look like this:
 * myFowDir
-    * 00_Inbox
+    * .fow
+    * 00_Inbox        
+        * jpg
+        * raw
+        * video
     * 01_Import
+        * jpg
+        * raw
+        * video
     * 02_Progress
 
+The directory 02_Progress holds your projects, images will be sorted in. As an example, the directory could look like this:
+* 02_Progress
+    * family
+        * summerHoliday2017
+    * calendar
+        * forGrandma
+        * forMe
+    * weekly
+        * week01
+        * week02
+
+A project directory has a fixed structure and constists of four sub directories:
+* week01
+    * final
+    * jpg
+    * raw
+    * work
+
 ## Workflow
+
 A good way to understand fow is to understand the workflow process. The fow workflow consist of the following steps.
 1. Import datai

@@ -2,7 +2,7 @@ Fow is a command line tool for an image file processing workflow. It gives suppo
 
 ## Requirements
 
-Fow is written in Python 3.5 on Ubuntu, so it can be executed on any platform. But multiple linux bases system commands are used, so it should run on any linux system. There is a deb file you can direct install on your Ubuntu bases system. Fow mandatory needs following installed components on your computer:
+Fow is written in Python 3.5 for Ubuntu, so it can be executed on any Debian based platform. But multiple linux bases system commands are used, so it should run on any linux system. There is a deb file you can direct install on your Ubuntu bases system. Fow mandatory needs following installed components on your computer:
 * Python
 * exiv2
 * exiftool

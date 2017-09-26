@@ -36,11 +36,12 @@ The directory 02_Progress holds your projects, images will be sorted in. As an e
         * week01
         * week02
 
-A project directory has a fixed structure and constists of four sub directories:
+A project directory has a fixed structure and constists of five sub directories:
 * week01
     * final
     * jpg
     * raw
+    * video
     * work
 
 ## Workflow

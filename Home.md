@@ -46,6 +46,8 @@ A project directory has a fixed structure and constists of five sub directories:
 
 ## Workflow
 
-A good way to understand fow is to understand the workflow process. The fow workflow consist of the following steps.
+A good way to understand fow is to understand the workflow process. Look at this overview:
 
-![Fow Workklow](https://github.com/chs8691/fow/tree/master/docs/fow-workflowpng.png )
+![Fow Workklow](https://github.com/chs8691/fow/blob/master/docs/fow-workflowpng.png )
+
+There is a deep dive into the workflow on [http://christian-schulzendorff.blogspot.de/2017/09/fow-foto-workflow-tool.html](Fow Blog) (German).

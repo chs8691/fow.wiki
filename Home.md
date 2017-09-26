@@ -1,11 +1,12 @@
-Fow is a command line tool for an image file processing workflow. It gives support for camera export, renaming, organizing in projects up to export the final images to defined destinations. Fow offers single commands to replace stupid drag'n drop steps, but fow doesn't offer commands for workflow steps you can do better with existing tools (for instance developing images with darktable).
+Fow is a command line tool for an image file processing workflow. It gives support for image loading from camera card, renaming image files, location tagging from track files, organizing images in projects up to export the final images to defined destinations. Fow offers single commands to replace stupid drag'n drop steps, but fow doesn't offer commands for workflow steps you can better do with existing tools (for instance developing images with darktable).
 
 ## Requirements
 
-Fow is written in Python 3.5 for Ubuntu, so it can be executed on any Debian based platform. But multiple linux bases system commands are used, so it should run on any linux system. There is a deb file you can direct install on your Ubuntu bases system. Fow mandatory needs following installed components on your computer:
+Fow is written in Python 3.5 for Linux based systems. There is a deb file you can direct install on your Ubuntu bases system or you can compile the source for any other Linux derivate. Fow mandatory needs following installed components on your computer:
 * Python
 * exiv2
 * exiftool
+* rsync
 
 ## What fow is - and what it's not 
 

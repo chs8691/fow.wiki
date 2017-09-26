@@ -48,4 +48,4 @@ A project directory has a fixed structure and constists of five sub directories:
 
 A good way to understand fow is to understand the workflow process. The fow workflow consist of the following steps.
 
-![Fow Workklow]( fow/docs/fow-workflowpng.png )
+![Fow Workklow](https://github.com/chs8691/fow/tree/master/docs/fow-workflowpng.png )

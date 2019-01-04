@@ -57,6 +57,7 @@ All commands at a glance:
 fow commands:
 * backup - save the fow to an external directory 
 * config - show and change settings of the fow. A setting is a key value pair.
+* exif - Set or show EXIF values for final images of the actual task
 * export - Copy final images to external destinations for the actual task
 * gps - add gps locations from gpx files
 * help - This help. Use "help <command>" for a specific command help
@@ -357,4 +358,41 @@ Now, let's take a look at the help pages of every single commands.
 
 
 
+NAME
+       exif - Set or show EXIF values for final images of the actual task
+
+SYNOPSIS
+       exif [--title  <value>] [--description  <value>] [--author] [--force] [--verbose] [<image>|<image nr>|all]
+
+       exif [--verbose] [<image>|<image nr>|all]
+
+       With the first command, EXIF values will be set. It must set at least on tag (title, description or author). With the second command, the EXIF tags can be shown.
+
+       The  command  just  handles image files (jpg) in the final directory of the actual task. By the last parameter, the files will be selected: A particular file name with <image>, the number of
+       the file, ordered like 'fow task' with <image nr> or 'all' to select all images. Without this parameter, theq first image is choosen (same as '1').
+
+       For '--author', the config value 'exif.author' must exists. It can be set with the config command. The placeholder '{YYYY}' can be used to set the actual year, e. g. for a copyright.
+
+       Only empty exif values will be set. To overwrite values, [--force] must be used.
+
+OPTIONS
+       Options:
+
+       --title, -t <value>
+              Set the title with the given text (use '  ' to enclose more-word texts).
+
+       --description, -d <value>
+              Set the description with the given text (use '  ' to enclose more-word texts)..TP
+
+       --author, -a
+              Set the author with the text from the given config value 'exif.author'.
+
+       --check, -c <value>
+              Dry run; just output what would be done.
+
+       --force, -f
+              Overwrite existing exif values.
+
+       --verbose, -v
+              Print also an info for untouched/unset tags.
 
